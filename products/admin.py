@@ -4,7 +4,7 @@ from .models import Products
 # Register your models here.
 
 class AdminProduct(admin.ModelAdmin):
-    list_display = ('name', 'description', 'price')
+    list_display = ('name', 'description', 'price','actif' , 'image')
 
 admin.site.register(Products, AdminProduct)
 
